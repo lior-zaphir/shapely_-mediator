@@ -1,0 +1,64 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{geometry}
+
+\geometry{margin=1in}
+
+\title{Shapley Mediator Analysis}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+This document presents the analysis of a Shapley mediator system for provider selection.
+
+\section{Satisfaction Matrix}
+The satisfaction matrix $\Sigma$ represents user-provider satisfaction values:
+
+\begin{equation}
+\Sigma = \begin{bmatrix}
+\sigma_{1,0} & \sigma_{1,1} & \sigma_{1,2} \\
+\sigma_{2,0} & \sigma_{2,1} & \sigma_{2,2} \\
+\sigma_{3,0} & \sigma_{3,1} & \sigma_{3,2}
+\end{bmatrix}
+\end{equation}
+
+\section{Results}
+\subsection{Selection Probabilities}
+The Shapley mediator computes selection probabilities for each user-provider pair:
+
+% You can add your results table here
+\begin{table}[h]
+\centering
+\caption{Per-User Selection Probabilities}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+User & Provider 0 & Provider 1 & Provider 2 \\
+\midrule
+User 0 & 0.033 & 0.383 & 0.483 \\
+User 1 & 0.383 & 0.233 & 0.283 \\
+User 2 & 0.083 & 0.783 & 0.033 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Expected Payoffs}
+The expected payoffs for each provider are:
+\begin{align}
+\pi_0 &= 0.50 \\
+\pi_1 &= 1.40 \\
+\pi_2 &= 0.80
+\end{align}
+
+\section{Conclusion}
+Provider 1 achieves the highest expected payoff in this configuration.
+
+\end{document}
